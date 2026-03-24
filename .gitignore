@@ -1,0 +1,8 @@
+bin/
+obj/
+.vscode/
+.vs/
+*.dll
+*.exe
+*.log
+.codex/
